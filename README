@@ -1,0 +1,22 @@
+# Cambia Business Software 🚀
+
+**🌐 Live:** [griferiascambia.com](https://griferiascambia.com/)
+
+A comprehensive Business Management and Operations Platform designed for high-efficiency workflow automation. This application leverages a modern full-stack architecture to manage complex business logic, real-time data, and secure user operations.
+
+## 🛠️ Tech Stack
+
+- **Frontend:** [React](https://reactjs.org/) + [Vite](https://vitejs.dev/) for high-performance builds.
+- **Language:** [TypeScript](https://www.typescriptlang.org/) for type-safe, maintainable code.
+- **Styling:** [Tailwind CSS](https://tailwindcss.com/) for responsive and modern UI design.
+- **Backend & Database:** [Supabase](https://supabase.com/) (BaaS) providing:
+  - Real-time PostgreSQL database.
+  - Custom Database Functions & Triggers (PL/pgSQL).
+  - Secure Authentication and Row Level Security (RLS).
+
+## ✨ Key Features
+
+- **👥 Client & Product Management:** Centralized database for managing client-sales representative relationships and a dynamic product catalog with real-time updates.
+- **📦 Order Management System (OMS):** End-to-end tracking of sales orders, from initial entry to fulfillment, ensuring operational consistency.
+- **🛡️ Secure Architecture:** Role-based access control and secure authentication managed via Supabase.
+- **📱 Responsive Design:** Optimized for seamless performance across desktop and mobile devices.
